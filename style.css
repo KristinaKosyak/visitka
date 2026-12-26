@@ -1,0 +1,19 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.card {
+font-family: 'Oswald', sans-serif;
+display: flex;
+justify-content: center;
+align-items: center;
+
+
+
+
+}
+h2{
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
